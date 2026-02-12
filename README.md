@@ -168,4 +168,6 @@ NSIGMA = 1.0                 # TopNSigma logit filtering threshold
 
 ## License
 
-This project was developed for academic purposes as part of the Natural Language Processing course at Sapienza University of Rome.
+Copyright (c) 2024-2026 Giorgia Barboni and Murad Hüseynov. All Rights Reserved.
+
+This project was developed for academic purposes as part of the Natural Language Processing course at Sapienza University of Rome. This work is protected by copyright and intended for academic review and potential publication. Any use, reproduction, modification, or distribution requires explicit written permission from the copyright holders. See the [LICENSE](LICENSE) file for full details.
